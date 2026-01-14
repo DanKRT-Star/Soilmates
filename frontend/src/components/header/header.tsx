@@ -50,12 +50,6 @@ const Header = () => {
                 Follow
               </Link>
             </NavigationMenuItem>
-
-            <NavigationMenuItem>
-              <Link to="/favorites" className="inline-flex h-9 w-max items-center justify-center rounded-md bg-background px-4 py-2 text-sm font-medium hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground">
-                Favorite
-              </Link>
-            </NavigationMenuItem>
           </NavigationMenuList>
         </NavigationMenu>
       </div>

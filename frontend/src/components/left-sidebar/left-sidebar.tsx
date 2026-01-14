@@ -5,7 +5,6 @@ import {
   Home,
   Leaf,
   Users,
-  Heart,
   Moon,
   Sun,
   User,
@@ -53,11 +52,6 @@ const data = {
       title: "Follow",
       url: "/follow",
       icon: Users,
-    },
-    {
-      title: "Favorite",
-      url: "/favorites",
-      icon: Heart,
     }
   ],
 }
