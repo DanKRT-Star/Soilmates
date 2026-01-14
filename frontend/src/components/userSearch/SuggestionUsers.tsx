@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Sparkles } from 'lucide-react'
-import UserCard from './userCard'
+import UserCard from './UserCard'
 
 interface SuggestedUsersProps {
   users: Array<{

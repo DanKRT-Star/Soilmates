@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
-import UserCard from './userCard'
+import UserCard from './UserCard'
 
 interface SearchResultsProps {
   users: Array<{
