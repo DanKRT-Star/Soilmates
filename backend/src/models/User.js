@@ -1,0 +1,60 @@
+import mongoose from "mongoose";
+
+const userSchema = new mongoose.Schema({
+    username: {
+        type: String,
+        required: true,
+        unique: true,
+        trim: true,
+        lowercase: true
+    },
+    hashedPassword: {
+        type: String,
+        required: true
+    },
+    email: {
+        type: String,
+        required: true,
+        unique: true,
+        trim: true,
+        lowercase: true
+    }, 
+    role: {
+        type: String,
+        enum: ['user', 'admin'],
+        default: 'user'
+    },
+    fullname: {
+        type: String,
+        required: true,
+        trim: true
+    },
+    avatarUrl: {
+        type: String
+    },
+    avatarId: {
+        type: String
+    },
+    bio: {
+        type: String,
+        maxlength: 500
+    },
+    phone: {
+        type: String,
+        sparse: true
+    },
+    followersCount: {
+        type: Number,
+        default: 0
+    },
+    location: {
+        type: String
+    },
+    followingsCount: {
+        type: Number,
+        default: 0
+    }
+}, { timestamps: true });
+
+const User = mongoose.model('User', userSchema);
+export default User;
